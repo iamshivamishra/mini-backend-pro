@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create User</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom animation -->
+  <style>
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+
+<body class="h-screen flex items-center justify-center bg-gradient-to-r from-purple-600 via-blue-500 to-pink-500 bg-[length:400%_400%] animate-[gradientBG_12s_ease_infinite]">
+
+  <div class="w-[350px] p-8 rounded-2xl bg-white/10 backdrop-blur-lg shadow-2xl text-center animate-[fadeIn_1s_ease]">
+
+    <!-- Navbar -->
+    <div class="mb-4">
+      <a href="/read" class="text-white text-sm px-3 py-1 rounded-lg hover:bg-white/20 transition">
+        Read Page
+      </a>
+    </div>
+
+    <!-- Heading -->
+    <h1 class="text-white text-2xl font-semibold mb-5">Create User</h1>
+
+    <!-- Form -->
+    <form action="/create" method="post" class="space-y-3">
+
+      <input type="text" name="name" placeholder="Name"
+        class="w-full p-3 rounded-xl bg-white/20 text-white placeholder-gray-300 outline-none focus:bg-white/30 focus:ring-2 focus:ring-white transition">
+
+      <input type="email" name="email" placeholder="Email"
+        class="w-full p-3 rounded-xl bg-white/20 text-white placeholder-gray-300 outline-none focus:bg-white/30 focus:ring-2 focus:ring-white transition">
+
+      <input type="text" name="image" placeholder="Image URL"
+        class="w-full p-3 rounded-xl bg-white/20 text-white placeholder-gray-300 outline-none focus:bg-white/30 focus:ring-2 focus:ring-white transition">
+
+      <button type="submit"
+        class="w-full p-3 mt-3 rounded-xl bg-gradient-to-r from-orange-500 to-pink-600 text-white font-medium transition transform hover:scale-105 hover:shadow-lg active:scale-95">
+        Create User
+      </button>
+
+    </form>
+  </div>
+
+</body>
+</html>
